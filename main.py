@@ -9,7 +9,7 @@ EB=[];KB=[]
 for i in range(32):
  r,f=i//4,2*(i%4)+(i//4&1)
  NM.append("abcdefgh"[f]+str(r+1));c=(7-abs(2*f-7))//2
- EB.append(100+AV[r]+c+5*(r==0));KB.append(192+3*c)
+ EB.append(100+AV[r]+c+5*(r==0));KB.append(200+3*c)
  s=[];j=[]
  for dr,df in((1,1),(1,-1),(-1,1),(-1,-1)):
   a,b=r+dr,f+df
@@ -65,7 +65,7 @@ def ev(b):
  s=0;n=0
  for i,p in enumerate(b):
   if p:s+=TP[p][i];n+=1
- if n<15:s+=s*(15-n)//44
+ if n<15:s+=s*(15-n)//38
  return s
 TT={};ND=[0];BUD=[0];KL={};HI={}
 class X(Exception):pass
